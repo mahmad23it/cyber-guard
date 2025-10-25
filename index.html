@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CyberGuard Hub — Professional Cybersecurity Services</title>
+  <meta name="description" content="CyberGuard Hub — Penetration testing, web security, network monitoring. Demo site for portfolio." />
+  <!-- Favicon (SVG) -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta name="theme-color" content="#002b22" />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <div class="logo">CyberGuard<span>Hub</span></div>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-left">
+        <h1 class="neon">CyberGuard Hub</h1>
+        <p class="lead">
+          Protecting digital assets with proactive security — Penetration testing, web application hardening,
+          and network defense for individuals and businesses.
+        </p>
+        <div class="hero-cta">
+          <a href="#services" class="btn">Our Services</a>
+          <a href="#contact" class="btn btn-outline">Contact Us</a>
+        </div>
+        <ul class="trust">
+          <li>✔️ Secure by design</li>
+          <li>✔️ Ethical hacking experts</li>
+          <li>✔️ Practical remediation</li>
+        </ul>
+      </div>
+
+      <div class="hero-right">
+        <div class="panel scan-card">
+          <div class="scan-header">
+            <strong>Web Scan (Demo)</strong>
+            <span class="status">idle</span>
+          </div>
+          <div class="scan-body">
+            <input id="scanUrl" type="text" placeholder="Enter website URL (demo only)" />
+            <button id="runScan" class="btn small">Run Quick Scan</button>
+            <div id="scanResult" class="scan-result hidden" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <div class="container">
+      <h2>About CyberGuard Hub</h2>
+      <p class="muted">
+        CyberGuard Hub is a demo cybersecurity firm website built to showcase core services, awareness materials,
+        and an interactive demo that simulates a basic security scan. It is intended for portfolio use and learning.
+      </p>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>🎯 Aim of the Website</h3>
+          <p>
+            The aim of CyberGuard Hub is to provide a professional, responsive platform that demonstrates cybersecurity
+            services, raises awareness about online threats, and showcases practical skills in web development and security.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>📌 Objectives</h3>
+          <ul>
+            <li>Showcase cybersecurity services (penetration testing, web security, network monitoring).</li>
+            <li>Provide educational content and best practices for safe online behaviour.</li>
+            <li>Demonstrate an interactive security demo (client-side simulation) without requiring a backend.</li>
+            <li>Be fully responsive and production-ready for GitHub Pages hosting.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="services">
+    <div class="container">
+      <h2>Our Services</h2>
+      <div class="service-grid">
+        <article class="service">
+          <h3>Penetration Testing</h3>
+          <p>Simulated attacks to find vulnerabilities and provide actionable remediation steps.</p>
+        </article>
+
+        <article class="service">
+          <h3>Web Application Security</h3>
+          <p>Code review and security hardening for web apps, preventing common attacks like XSS, SQLi.</p>
+        </article>
+
+        <article class="service">
+          <h3>Network Security</h3>
+          <p>Network design review, monitoring, and intrusion detection recommendations.</p>
+        </article>
+
+        <article class="service">
+          <h3>Security Awareness</h3>
+          <p>Training and resources for employees and students to recognize phishing and social engineering.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="features">
+    <div class="container">
+      <h2>Key Features</h2>
+      <div class="grid-3">
+        <div class="feature-card">
+          <h4>Interactive Demo</h4>
+          <p>A client-side scanner demo to illustrate what a quick vulnerability summary might look like.</p>
+        </div>
+        <div class="feature-card">
+          <h4>Responsive Design</h4>
+          <p>Mobile-first layout that adapts to phones, tablets, and desktops.</p>
+        </div>
+        <div class="feature-card">
+          <h4>Easy to Customize</h4>
+          <p>Clear code structure so you can add pages, documentation, or connect a backend later.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <p class="muted">Fill the form below — in this demo the form shows a confirmation alert (no backend required).</p>
+
+      <div class="contact-grid">
+        <form id="contactForm" class="contact-form" novalidate>
+          <label>
+            <span>Your Name</span>
+            <input type="text" name="name" id="name" placeholder="Your full name" required />
+          </label>
+
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" id="email" placeholder="you@example.com" required />
+          </label>
+
+          <label>
+            <span>Message</span>
+            <textarea name="message" id="message" rows="5" placeholder="Tell us about your security needs" required></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn">Send Message</button>
+            <button type="reset" class="btn btn-outline">Reset</button>
+          </div>
+        </form>
+
+        <aside class="contact-info">
+          <div class="info-card">
+            
+          <div class="info-card">
+            <h4>Support</h4>
+            <p>support@cyberguardhub.demo</p>
+          </div>
+          <div class="info-card">
+            <h4>Follow</h4>
+            <p>GitHub: <a href="https://github.com/" target="_blank" rel="noopener">/http://github.com/mahmad23it</a></p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+   <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2025 CyberGuard Hub — Demo project by  Er Mushtaq Ahmad Ganaie</p>
+    </div>
+  </footer>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — CyberGuard Hub</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar (reuse your existing navbar code if desired) -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="logo">CyberGuard<span>Hub</span></div>
+      <nav class="nav">
+        <ul>
+        
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  
